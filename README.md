@@ -6,8 +6,8 @@ Built for a computer programming assignment. This was my first Tkinter project.
 
 ## Screenshot
 
-<img width="354" height="669" alt="image" src="https://github.com/user-attachments/assets/416b4eb3-c1ad-48c1-8e3d-c1f2a7b40f0c" /> 
-<img width="350" height="666" alt="image" src="https://github.com/user-attachments/assets/630f26c0-3602-4207-a497-d9a68fcc4ea2" />
+<img width="345" height="660" alt="image" src="https://github.com/user-attachments/assets/2032c616-8223-4e78-8f89-a8b687cbd5dd" />
+
 
 
 

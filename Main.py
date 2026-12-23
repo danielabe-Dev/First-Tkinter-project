@@ -1,8 +1,8 @@
 import tkinter as tk
 
 # Constants
-CARS = ["Mclarean", "Ferrari", "Lambo", "Honda", "Toyota", "Hyundai"]
-PRICES = {"Mclarean": 900, "Ferrari": 800, "Lambo": 700, "Honda": 400, "Toyota": 300, "Hyundai": 200}
+CARS = ["McLaren", "Ferrari", "Lambo", "Honda", "Toyota", "Hyundai"]
+PRICES = {"McLaren": 900, "Ferrari": 800, "Lambo": 700, "Honda": 400, "Toyota": 300, "Hyundai": 200}
 MAX_CARS = 5
 EXTRA_LAPS_PRICE = 50  
 

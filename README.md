@@ -34,14 +34,13 @@ Built for a computer programming assignment. This was my first Tkinter project.
 
 1. The customer fills in their details and picks their cars and extra laps in the window.
 2. The program checks the inputs are valid. If something is wrong, it tells the user instead of carrying on.
-3. It works out the cost: [e.g. price per car + price per extra lap].
+3. It works out the cost: adds up the price of each selected car, plus £50 for each extra lap.
 4. It shows each item with its price, followed by the total.
 
 ## What I learned
 
 - How to build a GUI window in Tkinter
 - How to validate user input, such as the car selection, before using it
-- [Add one or two more things, e.g. what was hardest and how you fixed it]
 
 ## Next steps
 
